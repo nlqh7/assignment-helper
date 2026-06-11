@@ -1,7 +1,7 @@
 ---
 name: assignment-helper
 description: 解析老师发的 Word 作业文档（.docx），多 Agent 并行提取格式/内容/提交/评分等全部要点，输出可直接喂给 AI 的结构化 Markdown。
-skill_type: user
+skill_type: project
 ---
 
 # Assignment Helper
