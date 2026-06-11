@@ -15,7 +15,7 @@
 pip install python-docx Pillow
 
 # 2. 在 Claude Code 中使用
-/parse-assignment 老师作业.docx
+/assignment-helper 老师作业.docx
 
 # 3. 查看输出
 cat output/老师作业_结构化.md
